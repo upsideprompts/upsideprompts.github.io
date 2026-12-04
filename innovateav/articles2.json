@@ -110,21 +110,9 @@
     },
     {
       "category": "AV",
-      "date": "2026-03-16",
-      "link": "https://www.motortrend.com/news/nvidias-drive-hyperion-platform-gains-new-automaker-partners-for-level-4-autonomous-vehicles",
-      "title": "NVIDIA DRIVE Hyperion Platform Gains Automaker Partners for Level 4 Autonomous Vehicles"
-    },
-    {
-      "category": "AV",
       "date": "2026-03-01",
       "link": "https://link.springer.com/article/10.1038/s41586-026-10183-6",
       "title": "Nature: A Large-Scale Coherent 4D Imaging LiDAR Sensor on a Photonic Chip"
-    },
-    {
-      "category": "AV",
-      "date": "2025-09-03",
-      "link": "https://developer.nvidia.com/blog/accelerate-autonomous-vehicle-development-with-the-nvidia-drive-agx-thor-developer-kit/",
-      "title": "NVIDIA DRIVE AGX Thor Developer Kit Brings Blackwell Hardware to AV Development"
     },
     {
       "category": "AV",
